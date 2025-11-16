@@ -1,0 +1,166 @@
+*{
+    box-sizing: border-box;
+    font-family: "Momo Trust Display"
+}
+
+body{
+    color: white;
+    font-size: 1.25rem;
+    line-height: 1.5;
+    background: #060A1C;
+    background: linear-gradient(178deg, rgba(6, 10, 28, 1) 0%, rgba(10, 21, 64, 1) 100%);
+    background-repeat: no-repeat;
+}
+
+p{
+  font-size: 1rem;
+}
+
+img{
+    margin: 10px;
+}
+
+button{
+    background-color: #1f2535;
+    text-align: center;
+    color: white;
+    padding: 10px 25px 10px 25px;
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+button:hover{
+    background-color: #da3939;
+    color: black;
+}
+
+.header-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f2535;
+    border-radius: 14px;
+}
+
+.left-header-box{
+    font-size: 1.7rem;
+    margin: 1rem;
+}
+
+.right-header-box{
+
+    margin: 10px;
+    padding: 5px;
+    background-color: #32364d;
+
+}
+
+.wrapper{
+    max-inline-size: 1200px;
+    margin-inline: auto;
+}
+
+.selection-box-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-block-end: 20px;
+}
+
+.selection-box-wrapper ul{
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 5px;
+}
+
+.selection-box{
+    background-color: #1f2535;
+    text-align: center;
+    padding: 10px 25px 10px 25px;
+    border-radius: 20px;
+}
+
+.extension-section{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.extension-box{
+    display: grid;
+    background-color: #1f2535;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.extension-box:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+.extension-box-top{
+    display: flex;
+    margin: 10px;
+}
+
+.extension-box-bottom{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+/* SLIDER */
+
+.switch {
+  display: inline-block;
+  height: 34px;
+  position: relative;
+  width: 60px;
+}
+
+.switch input {
+  display:none;
+}
+
+.slider {
+  background-color: #ccc;
+  bottom: 0;
+  cursor: pointer;
+  left: 0;
+  position: absolute;
+  right: 0;
+  top: 0;
+  transition: .4s;
+}
+
+.slider:before {
+  background-color: #fff;
+  bottom: 4px;
+  content: "";
+  height: 26px;
+  left: 4px;
+  position: absolute;
+  transition: .4s;
+  width: 26px;
+}
+
+input:checked + .slider {
+  background-color: #f55a56;
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+/*  */
